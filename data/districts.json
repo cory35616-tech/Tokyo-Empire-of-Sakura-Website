@@ -1,0 +1,387 @@
+[
+ {
+  "id": "shinjuku",
+  "name": "Shinjuku",
+  "jp": "新宿",
+  "act": 1,
+  "identity": "Neon canyon of host clubs, karaoke towers and Sakura back rooms.",
+  "palette": [
+   "#ff2d6f",
+   "#7b2dff",
+   "#ffd166"
+  ],
+  "grid": [
+   0,
+   0
+  ],
+  "landmarks": [
+   "Sakura Honbu Tower",
+   "Kabuki-cho Gate",
+   "Omoide Alley",
+   "Metropolitan Hospital",
+   "Shinjuku Station South"
+  ],
+  "shops": [
+   "Konbini 24",
+   "Ramen Kaze",
+   "Host Club Velvet",
+   "Pachinko Gold",
+   "Tailor Kuro"
+  ],
+  "factions": [
+   "Sakura - Dragon Division",
+   "Sakura - Velvet Division",
+   "Shinjuku Breakers"
+  ],
+  "animals": [
+   "crow",
+   "stray cat",
+   "rat",
+   "pigeon"
+  ],
+  "music": "city-pop noir, 88 BPM, wet neon pads",
+  "weather": "light rain, neon haze"
+ },
+ {
+  "id": "shibuya",
+  "name": "Shibuya",
+  "jp": "渋谷",
+  "act": 1,
+  "identity": "Street culture, scramble crossings, racing meetups under the tracks.",
+  "palette": [
+   "#00e5ff",
+   "#ff3d81",
+   "#ffe066"
+  ],
+  "grid": [
+   1,
+   0
+  ],
+  "landmarks": [
+   "Scramble Crossing",
+   "Shibuya Underground Garage",
+   "Center Gai",
+   "Hachiko Plaza",
+   "Tower Records Annex"
+  ],
+  "shops": [
+   "Sneaker Vault",
+   "Cafe Analog",
+   "Gyaru Style Lab",
+   "Record Dive",
+   "Crepe Stand"
+  ],
+  "factions": [
+   "Redline Division",
+   "Shibuya Kings",
+   "Sakura - Ghost Division"
+  ],
+  "animals": [
+   "pigeon",
+   "crow",
+   "shiba inu",
+   "sparrow"
+  ],
+  "music": "hyperpop drift, 140 BPM, distorted 808",
+  "weather": "clear night, low fog"
+ },
+ {
+  "id": "roppongi",
+  "name": "Roppongi",
+  "jp": "六本木",
+  "act": 2,
+  "identity": "Glass towers, foreign money, champagne rooms and quiet knives.",
+  "palette": [
+   "#c9a227",
+   "#2b2b3d",
+   "#ff6b9d"
+  ],
+  "grid": [
+   2,
+   0
+  ],
+  "landmarks": [
+   "Roppongi Hills Deck",
+   "Velvet Sky Lounge",
+   "Gold Ledger Bank",
+   "Expat Row",
+   "Midtown Helipad"
+  ],
+  "shops": [
+   "Maison Aoi",
+   "Cigar Lounge 47",
+   "Art House Kiro",
+   "Sakura Teahouse",
+   "Diamond Exchange"
+  ],
+  "factions": [
+   "Sakura - Black Ledger",
+   "Roppongi Syndicate",
+   "Kobayashi Group"
+  ],
+  "animals": [
+   "crow",
+   "rat",
+   "peregrine falcon"
+  ],
+  "music": "lounge jazz, 96 BPM, muted trumpet",
+  "weather": "clear, warm wind"
+ },
+ {
+  "id": "akihabara",
+  "name": "Akihabara",
+  "jp": "秋葉原",
+  "act": 2,
+  "identity": "Electric town: arcades, component alleys, grey-market data brokers.",
+  "palette": [
+   "#39ff14",
+   "#00b3ff",
+   "#ff00a8"
+  ],
+  "grid": [
+   3,
+   0
+  ],
+  "landmarks": [
+   "Electric Town Gate",
+   "Arcade Nine",
+   "Component Alley",
+   "Ghost Server Room",
+   "Capsule Hotel Zero"
+  ],
+  "shops": [
+   "Bit Shop",
+   "Maid Cafe Moe",
+   "Retro Game Vault",
+   "Drone Depot",
+   "Data Broker Den"
+  ],
+  "factions": [
+   "Sakura - Ghost Division",
+   "Akiba Circuit",
+   "Null Sect"
+  ],
+  "animals": [
+   "crow",
+   "pigeon",
+   "rat",
+   "cat"
+  ],
+  "music": "chiptune industrial, 128 BPM",
+  "weather": "clear, static charge"
+ },
+ {
+  "id": "ginza",
+  "name": "Ginza",
+  "jp": "銀座",
+  "act": 3,
+  "identity": "Marble retail, tailored money, showroom supercars idling.",
+  "palette": [
+   "#f5f1e8",
+   "#c0c0c8",
+   "#8b1e3f"
+  ],
+  "grid": [
+   4,
+   0
+  ],
+  "landmarks": [
+   "Ginza Four-Chome",
+   "Imperial Motors Showroom",
+   "Sakura Trust Bank",
+   "Clock Tower",
+   "Silk Row"
+  ],
+  "shops": [
+   "Atelier Ginza",
+   "Watchmaker Sei",
+   "Sakura Trust",
+   "Perfume House Rin",
+   "Sushi Masa"
+  ],
+  "factions": [
+   "Sakura - Black Ledger",
+   "Ginza Old Money",
+   "Kobayashi Group"
+  ],
+  "animals": [
+   "pigeon",
+   "crow",
+   "koi"
+  ],
+  "music": "orchestral minimalism, 72 BPM, solo cello",
+  "weather": "clear, golden hour"
+ },
+ {
+  "id": "harajuku",
+  "name": "Harajuku",
+  "jp": "原宿",
+  "act": 3,
+  "identity": "Fashion tribes, backstreet ateliers, youth running the night.",
+  "palette": [
+   "#ff8fd0",
+   "#a0ffb0",
+   "#fff36b"
+  ],
+  "grid": [
+   5,
+   0
+  ],
+  "landmarks": [
+   "Takeshita Arch",
+   "Cat Street Ateliers",
+   "Yoyogi Green",
+   "Sakura Street Team Loft",
+   "Vintage Basement"
+  ],
+  "shops": [
+   "Layered Youth",
+   "Vintage Basement",
+   "Harajuku Candy",
+   "Nail Art Pop",
+   "Thrift Kingdom"
+  ],
+  "factions": [
+   "Harajuku Kids",
+   "Sakura - Velvet Division",
+   "Shibuya Kings"
+  ],
+  "animals": [
+   "cat",
+   "shiba inu",
+   "crow",
+   "sparrow"
+  ],
+  "music": "bedroom indie, 110 BPM, bright guitars",
+  "weather": "clear, blossom drift"
+ },
+ {
+  "id": "tokyo_bay",
+  "name": "Tokyo Bay",
+  "jp": "東京湾",
+  "act": 4,
+  "identity": "Container yards, cold water, cranes that never sleep.",
+  "palette": [
+   "#1b3a5c",
+   "#ff7a1a",
+   "#9fe6ff"
+  ],
+  "grid": [
+   6,
+   0
+  ],
+  "landmarks": [
+   "Pier Seven",
+   "Container Maze",
+   "Bay Bridge",
+   "Shipwreck Shelf",
+   "Coast Guard Station"
+  ],
+  "shops": [
+   "Dock Supply",
+   "Bait & Beer",
+   "Crane Operator Canteen",
+   "Harbor Clinic",
+   "Salvage Yard"
+  ],
+  "factions": [
+   "Sakura - Dragon Division",
+   "Bay Wolves",
+   "Coast Guard (corrupt)"
+  ],
+  "animals": [
+   "seagull",
+   "tuna",
+   "dolphin",
+   "shark",
+   "octopus"
+  ],
+  "music": "industrial drone, 84 BPM, metal reverb",
+  "weather": "salt fog, high wind"
+ },
+ {
+  "id": "yokohama",
+  "name": "Yokohama",
+  "jp": "横浜",
+  "act": 4,
+  "identity": "Rival port city: old warehouses, ferris wheel, foreign crews.",
+  "palette": [
+   "#ff4d4d",
+   "#2ec4b6",
+   "#f4d35e"
+  ],
+  "grid": [
+   7,
+   0
+  ],
+  "landmarks": [
+   "Minato Mirai Wheel",
+   "Red Brick Warehouse",
+   "Chinatown Gate",
+   "Rival Docks",
+   "Observatory Pier"
+  ],
+  "shops": [
+   "Noodle House Lan",
+   "Harbor Tailor",
+   "Import Parts Junk",
+   "Tea Dock",
+   "Ferris Arcade"
+  ],
+  "factions": [
+   "Yokohama Triad",
+   "Sakura - Dragon Division",
+   "Redline Division"
+  ],
+  "animals": [
+   "seagull",
+   "cat",
+   "cormorant",
+   "ray"
+  ],
+  "music": "shanty noir, 100 BPM, accordion + sub bass",
+  "weather": "overcast, harbor mist"
+ },
+ {
+  "id": "touge",
+  "name": "Hakone Touge",
+  "jp": "箱根峠",
+  "act": 5,
+  "identity": "Mountain switchbacks, guardrails, engine echo at 2 a.m.",
+  "palette": [
+   "#0b1d2a",
+   "#7bd389",
+   "#ffb703"
+  ],
+  "grid": [
+   3,
+   1
+  ],
+  "landmarks": [
+   "Hairpin Twelve",
+   "Toge Shrine",
+   "Mountain Diner",
+   "Lookout Overlook",
+   "Tunnel Nine"
+  ],
+  "shops": [
+   "Mountain Diner",
+   "Fuel Stand",
+   "Tire Shack",
+   "Shrine Stall"
+  ],
+  "factions": [
+   "Redline Division",
+   "Touge Ronin",
+   "Sakura - Dragon Division"
+  ],
+  "animals": [
+   "deer",
+   "boar",
+   "macaque",
+   "owl"
+  ],
+  "music": "drum & bass, 174 BPM, mountain reverb",
+  "weather": "cold fog, wet asphalt"
+ }
+]
