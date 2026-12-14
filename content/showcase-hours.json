@@ -1,0 +1,995 @@
+[
+  {
+    "hour": 1,
+    "missions": [
+      "MSN_0001",
+      "MSN_0002",
+      "MSN_0827",
+      "MSN_0359"
+    ],
+    "categories": [
+      "exploration",
+      "main",
+      "nightlife"
+    ],
+    "estimated_minutes": 73,
+    "act": 1,
+    "title": "Hour 1: Everything We Loyalty",
+    "id": "HOUR_001"
+  },
+  {
+    "hour": 2,
+    "missions": [
+      "MSN_0003",
+      "MSN_0260",
+      "MSN_0105"
+    ],
+    "categories": [
+      "gang",
+      "main",
+      "sakura"
+    ],
+    "estimated_minutes": 58,
+    "act": 1,
+    "title": "Hour 2: The Fifth Name",
+    "id": "HOUR_002"
+  },
+  {
+    "hour": 3,
+    "missions": [
+      "MSN_0004",
+      "MSN_0753",
+      "MSN_0751",
+      "MSN_0901"
+    ],
+    "categories": [
+      "dynamic",
+      "main",
+      "police"
+    ],
+    "estimated_minutes": 59,
+    "act": 1,
+    "title": "Hour 3: The Fifth Door",
+    "id": "HOUR_003"
+  },
+  {
+    "hour": 4,
+    "missions": [
+      "MSN_0005",
+      "MSN_0108",
+      "MSN_0907",
+      "MSN_0460"
+    ],
+    "categories": [
+      "dynamic",
+      "main",
+      "racing",
+      "sakura"
+    ],
+    "estimated_minutes": 58,
+    "act": 1,
+    "title": "Hour 4: The Fifth Silence",
+    "id": "HOUR_004"
+  },
+  {
+    "hour": 5,
+    "missions": [
+      "MSN_0006",
+      "MSN_0007",
+      "MSN_0829",
+      "MSN_0263"
+    ],
+    "categories": [
+      "exploration",
+      "gang",
+      "main"
+    ],
+    "estimated_minutes": 58,
+    "act": 1,
+    "title": "Hour 5: Last Train to Harbor",
+    "id": "HOUR_005"
+  },
+  {
+    "hour": 6,
+    "missions": [
+      "MSN_0008",
+      "MSN_0107",
+      "MSN_0555",
+      "MSN_0361",
+      "MSN_0462",
+      "MSN_0660"
+    ],
+    "categories": [
+      "character",
+      "heist",
+      "main",
+      "nightlife",
+      "racing",
+      "sakura"
+    ],
+    "estimated_minutes": 84,
+    "act": 1,
+    "title": "Hour 6: Under the Debt",
+    "id": "HOUR_006"
+  },
+  {
+    "hour": 7,
+    "missions": [
+      "MSN_0009",
+      "MSN_0109",
+      "MSN_0558",
+      "MSN_0828",
+      "MSN_0755"
+    ],
+    "categories": [
+      "exploration",
+      "heist",
+      "main",
+      "police",
+      "sakura"
+    ],
+    "estimated_minutes": 61,
+    "act": 1,
+    "title": "Hour 7: Last Train to Door",
+    "id": "HOUR_007"
+  },
+  {
+    "hour": 8,
+    "missions": [
+      "MSN_0010",
+      "MSN_0657",
+      "MSN_0911",
+      "MSN_0663"
+    ],
+    "categories": [
+      "character",
+      "dynamic",
+      "main"
+    ],
+    "estimated_minutes": 58,
+    "act": 1,
+    "title": "Hour 8: Under the Hour",
+    "id": "HOUR_008"
+  },
+  {
+    "hour": 9,
+    "missions": [
+      "MSN_0011",
+      "MSN_0012",
+      "MSN_0459",
+      "MSN_0760"
+    ],
+    "categories": [
+      "main",
+      "police",
+      "racing"
+    ],
+    "estimated_minutes": 60,
+    "act": 1,
+    "title": "Hour 9: Last Train to Tide",
+    "id": "HOUR_009"
+  },
+  {
+    "hour": 10,
+    "missions": [
+      "MSN_0013",
+      "MSN_0905",
+      "MSN_0561",
+      "MSN_0908",
+      "MSN_0835"
+    ],
+    "categories": [
+      "dynamic",
+      "exploration",
+      "heist",
+      "main"
+    ],
+    "estimated_minutes": 63,
+    "act": 1,
+    "title": "Hour 10: What the Rain Witness",
+    "id": "HOUR_010"
+  },
+  {
+    "hour": 11,
+    "missions": [
+      "MSN_0014",
+      "MSN_0254",
+      "MSN_0659"
+    ],
+    "categories": [
+      "character",
+      "gang",
+      "main"
+    ],
+    "estimated_minutes": 60,
+    "act": 1,
+    "title": "Hour 11: Everything We Tide",
+    "id": "HOUR_011"
+  },
+  {
+    "hour": 12,
+    "missions": [
+      "MSN_0015",
+      "MSN_0253",
+      "MSN_0261",
+      "MSN_0554"
+    ],
+    "categories": [
+      "gang",
+      "heist",
+      "main"
+    ],
+    "estimated_minutes": 70,
+    "act": 1,
+    "title": "Hour 12: The Fifth Harbor",
+    "id": "HOUR_012"
+  },
+  {
+    "hour": 13,
+    "missions": [
+      "MSN_0016",
+      "MSN_0017",
+      "MSN_0262",
+      "MSN_0112",
+      "MSN_0759"
+    ],
+    "categories": [
+      "gang",
+      "main",
+      "police",
+      "sakura"
+    ],
+    "estimated_minutes": 74,
+    "act": 1,
+    "title": "Hour 13: The Weight of Silence",
+    "id": "HOUR_013"
+  },
+  {
+    "hour": 14,
+    "missions": [
+      "MSN_0018",
+      "MSN_0256",
+      "MSN_0360",
+      "MSN_0353"
+    ],
+    "categories": [
+      "gang",
+      "main",
+      "nightlife"
+    ],
+    "estimated_minutes": 59,
+    "act": 1,
+    "title": "Hour 14: Last Train to Harbor",
+    "id": "HOUR_014"
+  },
+  {
+    "hour": 15,
+    "missions": [
+      "MSN_0019",
+      "MSN_0912",
+      "MSN_0563",
+      "MSN_0463",
+      "MSN_0903",
+      "MSN_0115"
+    ],
+    "categories": [
+      "dynamic",
+      "heist",
+      "main",
+      "racing",
+      "sakura"
+    ],
+    "estimated_minutes": 65,
+    "act": 1,
+    "title": "Hour 15: Before the Witness",
+    "id": "HOUR_015"
+  },
+  {
+    "hour": 16,
+    "missions": [
+      "MSN_0020",
+      "MSN_0252",
+      "MSN_0909",
+      "MSN_0101"
+    ],
+    "categories": [
+      "dynamic",
+      "gang",
+      "main",
+      "sakura"
+    ],
+    "estimated_minutes": 78,
+    "act": 1,
+    "title": "Hour 16: Last Train to Silence",
+    "id": "HOUR_016"
+  },
+  {
+    "hour": 17,
+    "missions": [
+      "MSN_0021",
+      "MSN_0022",
+      "MSN_0844",
+      "MSN_0566",
+      "MSN_0373",
+      "MSN_0134"
+    ],
+    "categories": [
+      "exploration",
+      "heist",
+      "main",
+      "nightlife",
+      "sakura"
+    ],
+    "estimated_minutes": 78,
+    "act": 2,
+    "title": "Hour 17: The Weight of Name",
+    "id": "HOUR_017"
+  },
+  {
+    "hour": 18,
+    "missions": [
+      "MSN_0023",
+      "MSN_0841",
+      "MSN_0918",
+      "MSN_0761"
+    ],
+    "categories": [
+      "dynamic",
+      "exploration",
+      "main",
+      "police"
+    ],
+    "estimated_minutes": 79,
+    "act": 2,
+    "title": "Hour 18: Under the Debt",
+    "id": "HOUR_018"
+  },
+  {
+    "hour": 19,
+    "missions": [
+      "MSN_0024",
+      "MSN_0665",
+      "MSN_0839"
+    ],
+    "categories": [
+      "character",
+      "exploration",
+      "main"
+    ],
+    "estimated_minutes": 61,
+    "act": 2,
+    "title": "Hour 19: Everything We Sakura",
+    "id": "HOUR_019"
+  },
+  {
+    "hour": 20,
+    "missions": [
+      "MSN_0025",
+      "MSN_0125",
+      "MSN_0763"
+    ],
+    "categories": [
+      "main",
+      "police",
+      "sakura"
+    ],
+    "estimated_minutes": 58,
+    "act": 2,
+    "title": "Hour 20: The Fifth Hour",
+    "id": "HOUR_020"
+  },
+  {
+    "hour": 21,
+    "missions": [
+      "MSN_0026",
+      "MSN_0027",
+      "MSN_0366",
+      "MSN_0762",
+      "MSN_0128"
+    ],
+    "categories": [
+      "main",
+      "nightlife",
+      "police",
+      "sakura"
+    ],
+    "estimated_minutes": 63,
+    "act": 2,
+    "title": "Hour 21: Last Train to Harbor",
+    "id": "HOUR_021"
+  },
+  {
+    "hour": 22,
+    "missions": [
+      "MSN_0028",
+      "MSN_0266",
+      "MSN_0840",
+      "MSN_0571",
+      "MSN_0567",
+      "MSN_0573",
+      "MSN_0469"
+    ],
+    "categories": [
+      "exploration",
+      "gang",
+      "heist",
+      "main",
+      "racing"
+    ],
+    "estimated_minutes": 63,
+    "act": 2,
+    "title": "Hour 22: What the Rain Tide",
+    "id": "HOUR_022"
+  },
+  {
+    "hour": 23,
+    "missions": [
+      "MSN_0029",
+      "MSN_0671",
+      "MSN_0123",
+      "MSN_0664"
+    ],
+    "categories": [
+      "character",
+      "main",
+      "sakura"
+    ],
+    "estimated_minutes": 70,
+    "act": 2,
+    "title": "Hour 23: Everything We Harbor",
+    "id": "HOUR_023"
+  },
+  {
+    "hour": 24,
+    "missions": [
+      "MSN_0030",
+      "MSN_0474",
+      "MSN_0131",
+      "MSN_0564",
+      "MSN_0672",
+      "MSN_0136"
+    ],
+    "categories": [
+      "character",
+      "heist",
+      "main",
+      "racing",
+      "sakura"
+    ],
+    "estimated_minutes": 63,
+    "act": 2,
+    "title": "Hour 24: The Fifth Harbor",
+    "id": "HOUR_024"
+  },
+  {
+    "hour": 25,
+    "missions": [
+      "MSN_0031",
+      "MSN_0032",
+      "MSN_0364",
+      "MSN_0674",
+      "MSN_0132"
+    ],
+    "categories": [
+      "character",
+      "main",
+      "nightlife",
+      "sakura"
+    ],
+    "estimated_minutes": 84,
+    "act": 2,
+    "title": "Hour 25: The Fifth Sakura",
+    "id": "HOUR_025"
+  },
+  {
+    "hour": 26,
+    "missions": [
+      "MSN_0033",
+      "MSN_0124",
+      "MSN_0667",
+      "MSN_0669"
+    ],
+    "categories": [
+      "character",
+      "main",
+      "sakura"
+    ],
+    "estimated_minutes": 62,
+    "act": 2,
+    "title": "Hour 26: The Weight of Hour",
+    "id": "HOUR_026"
+  },
+  {
+    "hour": 27,
+    "missions": [
+      "MSN_0034",
+      "MSN_0284",
+      "MSN_0141",
+      "MSN_0379",
+      "MSN_0772"
+    ],
+    "categories": [
+      "gang",
+      "main",
+      "nightlife",
+      "police",
+      "sakura"
+    ],
+    "estimated_minutes": 72,
+    "act": 3,
+    "title": "Hour 27: Last Train to Witness",
+    "id": "HOUR_027"
+  },
+  {
+    "hour": 28,
+    "missions": [
+      "MSN_0035",
+      "MSN_0681",
+      "MSN_0846"
+    ],
+    "categories": [
+      "character",
+      "exploration",
+      "main"
+    ],
+    "estimated_minutes": 62,
+    "act": 3,
+    "title": "Hour 28: A Quiet Loyalty",
+    "id": "HOUR_028"
+  },
+  {
+    "hour": 29,
+    "missions": [
+      "MSN_0036",
+      "MSN_0037",
+      "MSN_0676"
+    ],
+    "categories": [
+      "character",
+      "main"
+    ],
+    "estimated_minutes": 68,
+    "act": 3,
+    "title": "Hour 29: Last Train to Name",
+    "id": "HOUR_029"
+  },
+  {
+    "hour": 30,
+    "missions": [
+      "MSN_0038",
+      "MSN_0484",
+      "MSN_0376",
+      "MSN_0140",
+      "MSN_0677",
+      "MSN_0581"
+    ],
+    "categories": [
+      "character",
+      "heist",
+      "main",
+      "nightlife",
+      "racing",
+      "sakura"
+    ],
+    "estimated_minutes": 67,
+    "act": 3,
+    "title": "Hour 30: Under the Name",
+    "id": "HOUR_030"
+  },
+  {
+    "hour": 31,
+    "missions": [
+      "MSN_0039",
+      "MSN_0680",
+      "MSN_0280"
+    ],
+    "categories": [
+      "character",
+      "gang",
+      "main"
+    ],
+    "estimated_minutes": 64,
+    "act": 3,
+    "title": "Hour 31: The Fifth Ledger",
+    "id": "HOUR_031"
+  },
+  {
+    "hour": 32,
+    "missions": [
+      "MSN_0040",
+      "MSN_0927",
+      "MSN_0576",
+      "MSN_0851",
+      "MSN_0277"
+    ],
+    "categories": [
+      "dynamic",
+      "exploration",
+      "gang",
+      "heist",
+      "main"
+    ],
+    "estimated_minutes": 75,
+    "act": 3,
+    "title": "Hour 32: A Quiet Debt",
+    "id": "HOUR_032"
+  },
+  {
+    "hour": 33,
+    "missions": [
+      "MSN_0041",
+      "MSN_0042",
+      "MSN_0687"
+    ],
+    "categories": [
+      "character",
+      "main"
+    ],
+    "estimated_minutes": 74,
+    "act": 3,
+    "title": "Hour 33: Before the Loyalty",
+    "id": "HOUR_033"
+  },
+  {
+    "hour": 34,
+    "missions": [
+      "MSN_0043",
+      "MSN_0683",
+      "MSN_0678"
+    ],
+    "categories": [
+      "character",
+      "main"
+    ],
+    "estimated_minutes": 58,
+    "act": 3,
+    "title": "Hour 34: Before the Promise",
+    "id": "HOUR_034"
+  },
+  {
+    "hour": 35,
+    "missions": [
+      "MSN_0044",
+      "MSN_0479",
+      "MSN_0143",
+      "MSN_0779"
+    ],
+    "categories": [
+      "main",
+      "police",
+      "racing",
+      "sakura"
+    ],
+    "estimated_minutes": 70,
+    "act": 3,
+    "title": "Hour 35: Last Train to Silence",
+    "id": "HOUR_035"
+  },
+  {
+    "hour": 36,
+    "missions": [
+      "MSN_0045",
+      "MSN_0139",
+      "MSN_0770",
+      "MSN_0775"
+    ],
+    "categories": [
+      "main",
+      "police",
+      "sakura"
+    ],
+    "estimated_minutes": 61,
+    "act": 3,
+    "title": "Hour 36: The Weight of Loyalty",
+    "id": "HOUR_036"
+  },
+  {
+    "hour": 37,
+    "missions": [
+      "MSN_0046",
+      "MSN_0047",
+      "MSN_0397"
+    ],
+    "categories": [
+      "main",
+      "nightlife"
+    ],
+    "estimated_minutes": 65,
+    "act": 4,
+    "title": "Hour 37: Last Train to Harbor",
+    "id": "HOUR_037"
+  },
+  {
+    "hour": 38,
+    "missions": [
+      "MSN_0048",
+      "MSN_0163",
+      "MSN_0161",
+      "MSN_0944",
+      "MSN_0691",
+      "MSN_0946"
+    ],
+    "categories": [
+      "character",
+      "dynamic",
+      "main",
+      "sakura"
+    ],
+    "estimated_minutes": 77,
+    "act": 4,
+    "title": "Hour 38: Before the Ledger",
+    "id": "HOUR_038"
+  },
+  {
+    "hour": 39,
+    "missions": [
+      "MSN_0049",
+      "MSN_0948",
+      "MSN_0787",
+      "MSN_0495"
+    ],
+    "categories": [
+      "dynamic",
+      "main",
+      "police",
+      "racing"
+    ],
+    "estimated_minutes": 61,
+    "act": 4,
+    "title": "Hour 39: Last Train to Hour",
+    "id": "HOUR_039"
+  },
+  {
+    "hour": 40,
+    "missions": [
+      "MSN_0050",
+      "MSN_0167",
+      "MSN_0289",
+      "MSN_0164"
+    ],
+    "categories": [
+      "gang",
+      "main",
+      "sakura"
+    ],
+    "estimated_minutes": 72,
+    "act": 4,
+    "title": "Hour 40: What the Rain Witness",
+    "id": "HOUR_040"
+  },
+  {
+    "hour": 41,
+    "missions": [
+      "MSN_0051",
+      "MSN_0052",
+      "MSN_0945",
+      "MSN_0498"
+    ],
+    "categories": [
+      "dynamic",
+      "main",
+      "racing"
+    ],
+    "estimated_minutes": 74,
+    "act": 4,
+    "title": "Hour 41: Under the Silence",
+    "id": "HOUR_041"
+  },
+  {
+    "hour": 42,
+    "missions": [
+      "MSN_0053",
+      "MSN_0784",
+      "MSN_0293",
+      "MSN_0856",
+      "MSN_0592"
+    ],
+    "categories": [
+      "exploration",
+      "gang",
+      "heist",
+      "main",
+      "police"
+    ],
+    "estimated_minutes": 61,
+    "act": 4,
+    "title": "Hour 42: Before the Promise",
+    "id": "HOUR_042"
+  },
+  {
+    "hour": 43,
+    "missions": [
+      "MSN_0054",
+      "MSN_0862",
+      "MSN_0860",
+      "MSN_0947",
+      "MSN_0291"
+    ],
+    "categories": [
+      "dynamic",
+      "exploration",
+      "gang",
+      "main"
+    ],
+    "estimated_minutes": 68,
+    "act": 4,
+    "title": "Hour 43: Before the Loyalty",
+    "id": "HOUR_043"
+  },
+  {
+    "hour": 44,
+    "missions": [
+      "MSN_0055",
+      "MSN_0690",
+      "MSN_0290",
+      "MSN_0389"
+    ],
+    "categories": [
+      "character",
+      "gang",
+      "main",
+      "nightlife"
+    ],
+    "estimated_minutes": 61,
+    "act": 4,
+    "title": "Hour 44: What the Rain Promise",
+    "id": "HOUR_044"
+  },
+  {
+    "hour": 45,
+    "missions": [
+      "MSN_0056",
+      "MSN_0057",
+      "MSN_0695"
+    ],
+    "categories": [
+      "character",
+      "main"
+    ],
+    "estimated_minutes": 58,
+    "act": 4,
+    "title": "Hour 45: The Weight of Name",
+    "id": "HOUR_045"
+  },
+  {
+    "hour": 46,
+    "missions": [
+      "MSN_0058",
+      "MSN_0298",
+      "MSN_0398",
+      "MSN_0594",
+      "MSN_0162"
+    ],
+    "categories": [
+      "gang",
+      "heist",
+      "main",
+      "nightlife",
+      "sakura"
+    ],
+    "estimated_minutes": 79,
+    "act": 4,
+    "title": "Hour 46: Under the Promise",
+    "id": "HOUR_046"
+  },
+  {
+    "hour": 47,
+    "missions": [
+      "MSN_0059",
+      "MSN_0404",
+      "MSN_0869"
+    ],
+    "categories": [
+      "exploration",
+      "main",
+      "nightlife"
+    ],
+    "estimated_minutes": 78,
+    "act": 5,
+    "title": "Hour 47: A Quiet Door",
+    "id": "HOUR_047"
+  },
+  {
+    "hour": 48,
+    "missions": [
+      "MSN_0060",
+      "MSN_0952",
+      "MSN_0604",
+      "MSN_0189"
+    ],
+    "categories": [
+      "dynamic",
+      "heist",
+      "main",
+      "sakura"
+    ],
+    "estimated_minutes": 71,
+    "act": 5,
+    "title": "Hour 48: Under the Promise",
+    "id": "HOUR_048"
+  },
+  {
+    "hour": 49,
+    "missions": [
+      "MSN_0061",
+      "MSN_0062",
+      "MSN_0504",
+      "MSN_0960",
+      "MSN_0790"
+    ],
+    "categories": [
+      "dynamic",
+      "main",
+      "police",
+      "racing"
+    ],
+    "estimated_minutes": 75,
+    "act": 5,
+    "title": "Hour 49: The Fifth Door",
+    "id": "HOUR_049"
+  },
+  {
+    "hour": 50,
+    "missions": [
+      "MSN_0063",
+      "MSN_0712",
+      "MSN_0792",
+      "MSN_0188",
+      "MSN_0183",
+      "MSN_0506"
+    ],
+    "categories": [
+      "character",
+      "main",
+      "police",
+      "racing",
+      "sakura"
+    ],
+    "estimated_minutes": 78,
+    "act": 5,
+    "title": "Hour 50: The Weight of Name",
+    "id": "HOUR_050"
+  },
+  {
+    "hour": 51,
+    "missions": [
+      "MSN_0064",
+      "MSN_0502",
+      "MSN_0870",
+      "MSN_0180",
+      "MSN_0301",
+      "MSN_0868",
+      "MSN_0702"
+    ],
+    "categories": [
+      "character",
+      "exploration",
+      "gang",
+      "main",
+      "racing",
+      "sakura"
+    ],
+    "estimated_minutes": 79,
+    "act": 5,
+    "title": "Hour 51: A Quiet Door",
+    "id": "HOUR_051"
+  },
+  {
+    "hour": 52,
+    "missions": [
+      "MSN_0065",
+      "MSN_0178",
+      "MSN_0190",
+      "MSN_0411"
+    ],
+    "categories": [
+      "main",
+      "nightlife",
+      "sakura"
+    ],
+    "estimated_minutes": 75,
+    "act": 5,
+    "title": "Hour 52: A Quiet Loyalty",
+    "id": "HOUR_052"
+  }
+]
