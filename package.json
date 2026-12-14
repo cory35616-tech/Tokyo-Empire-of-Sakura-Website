@@ -1,0 +1,9 @@
+{
+  "name": "tokyo-empire-of-sakura-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cinematic static showcase website for TOKYO: EMPIRE OF SAKURA",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
