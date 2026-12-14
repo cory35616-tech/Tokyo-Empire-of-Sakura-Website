@@ -1,0 +1,50 @@
+[
+  {
+    "act": 1,
+    "title": "The First Name",
+    "hours": "01–10",
+    "milestone": "Onboarding, first faction, Shinjuku / Shibuya loop"
+  },
+  {
+    "act": 2,
+    "title": "Neon Oaths",
+    "hours": "11–20",
+    "milestone": "District reputation, nightlife, first major rival"
+  },
+  {
+    "act": 3,
+    "title": "The Red Ledger",
+    "hours": "21–30",
+    "milestone": "Heists, evidence, police heat and branching outcomes"
+  },
+  {
+    "act": 4,
+    "title": "Glass Kingdom",
+    "hours": "31–40",
+    "milestone": "Ginza / Roppongi properties and elite faction arc"
+  },
+  {
+    "act": 5,
+    "title": "The Broken Tide",
+    "hours": "41–50",
+    "milestone": "Tokyo Bay / Yokohama maritime missions and dive gameplay"
+  },
+  {
+    "act": 6,
+    "title": "Mountain of Ash",
+    "hours": "51–60",
+    "milestone": "Touge races, wildlife and mountain boss chain"
+  },
+  {
+    "act": 7,
+    "title": "Empire of Masks",
+    "hours": "61–70",
+    "milestone": "Multi-district faction war and character resolutions"
+  },
+  {
+    "act": 8,
+    "title": "Last Sakura",
+    "hours": "71–80",
+    "milestone": "Final district convergence, finale and epilogue"
+  }
+]
