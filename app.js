@@ -1,20 +1,17 @@
-const $ = (s)=>document.querySelector(s);
-const districtList=$('#district-list');
-const fallbackDistricts=[
-{name:'Shinjuku',jp:'新宿',identity:'Neon canyon of host clubs, karaoke towers and Sakura back rooms.',landmarks:['Sakura Honbu Tower','Kabuki-cho Gate','Omoide Alley'],factions:['Sakura Organization','Shinjuku Breakers']},
-{name:'Shibuya',jp:'渋谷',identity:'Street culture, scramble crossings, racing meetups under the tracks.',landmarks:['Scramble Crossing','Center Gai'],factions:['Redline Division','Shibuya Kings']},
-{name:'Roppongi',jp:'六本木',identity:'Glass towers, foreign money, champagne rooms and quiet knives.',landmarks:['Roppongi Hills'],factions:['Sakura Organization']},
-{name:'Akihabara',jp:'秋葉原',identity:'Electric town: arcades, component alleys, grey-market data brokers.',landmarks:['Electric Town Gate'],factions:['Ghost Division']},
-{name:'Ginza',jp:'銀座',identity:'Marble retail, tailored money, showroom supercars idling.',landmarks:['Ginza Crossing'],factions:['Elite Faction']},
-{name:'Harajuku',jp:'原宿',identity:'Fashion tribes, backstreet ateliers, youth running the night.',landmarks:['Takeshita Street'],factions:['Street Crews']},
-{name:'Tokyo Bay',jp:'東京湾',identity:'Container yards, cold water, cranes that never sleep.',landmarks:['Container Terminal'],factions:['Port Crews']},
-{name:'Yokohama',jp:'横浜',identity:'Rival port city: old warehouses, ferris wheel, foreign crews.',landmarks:['Red Brick Warehouse'],factions:['Harbor Syndicate']},
-{name:'Hakone Touge',jp:'箱根峠',identity:'Mountain switchbacks, guardrails, engine echo at 2 a.m.',landmarks:['Mountain Pass'],factions:['Touge Racers']}
+const districtInfo=[
+["新宿","SHINJUKU","A neon canyon of towering signs, hidden rooms and rival crews. The empire's pulse beats loudest here.",["NEON NIGHTLIFE","FACTION TERRITORY","URBAN EXPLORATION"]],
+["渋谷","SHIBUYA","The city's restless heartbeat: crowded crossings, street culture, late-night meetups and rival crews.",["STREET CULTURE","NIGHTLIFE","CITY CROSSING"]],
+["銀座","GINZA","Polished avenues, private power and luxury storefronts conceal a district where influence is currency.",["LUXURY","ELITE FACTIONS","HIGH SOCIETY"]],
+["浅草","ASAKUSA","Lantern-lit streets and historic temple grounds carry the old spirit of Tokyo into a changing age.",["HERITAGE","TEMPLES","HIDDEN HISTORY"]],
+["お台場","ODAIBA","A waterfront frontier of futuristic architecture, broad promenades and industrial secrets.",["WATERFRONT","FUTURE FRONTIER","COASTAL ROUTES"]],
+["上野","UENO","Museum avenues, green spaces and quiet neighborhoods offer a different rhythm beneath the city lights.",["PARKLAND","CULTURE","WILDLIFE"]],
+["秋葉原","AKIHABARA","Electric signs, arcades and specialist alleys form a maze of technology, commerce and underground deals.",["TECHNOLOGY","ARCADES","UNDERGROUND NETWORK"]],
+["六本木","ROPPONGI","Glass towers, galleries and after-hours rooms form a playground for the city's most powerful factions.",["SKYLINE","NIGHTLIFE","ELITE DISTRICT"]],
+["東京湾","TOKYO BAY","Container terminals, shipyards and open water mark the edge of the metropolis — and the next frontier.",["PORT INDUSTRY","OPEN WATER","FINAL FRONTIER"]]
 ];
-let districts=fallbackDistricts;
-function renderDistricts(){districtList.innerHTML='';districts.forEach((d,i)=>{const b=document.createElement('button');b.className='district-button'+(i===0?' active':'');b.innerHTML=`<span class="num">0${i+1}</span><span><strong>${d.name.toUpperCase()}</strong><small>${d.jp||'TOKYO DISTRICT'}</small></span>`;b.addEventListener('click',()=>selectDistrict(i));districtList.appendChild(b)});selectDistrict(0)}
-function selectDistrict(i){const d=districts[i];document.querySelectorAll('.district-button').forEach((b,n)=>b.classList.toggle('active',n===i));$('#district-jp').textContent=d.jp||'東京';$('#district-name').textContent=d.name.toUpperCase();$('#district-desc').textContent=d.identity;$('#district-index').textContent=`0${i+1} / 09`;$('#district-tags').innerHTML=(d.landmarks||[]).slice(0,3).map(x=>`<span>${x}</span>`).join('')}
-fetch('data/districts.json').then(r=>r.json()).then(x=>{if(Array.isArray(x)&&x.length===9)districts=x;renderDistricts()}).catch(renderDistricts);
-fetch('data/characters.json').then(r=>r.json()).then(chars=>{$('#character-strip').innerHTML=chars.slice(0,14).map(c=>`<div class="character-chip"><b>${c.name}</b><span>${c.alias?c.alias+' · ':''}${c.role} / ${(c.faction||'').replaceAll('&','&amp;')}</span></div>`).join('')}).catch(()=>$('#character-strip').textContent='Character roster is available in the project data package.');
-const menu=$('.menu');menu.addEventListener('click',()=>document.querySelector('.topbar nav').classList.toggle('open'));
-document.querySelectorAll('.topbar nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.topbar nav').classList.remove('open')));
+const nav=[...document.querySelectorAll(".district")];
+function selectDistrict(i){const d=districtInfo[i];if(!d)return;nav.forEach((b,n)=>b.classList.toggle("active",n===i));document.querySelector("#district-jp").textContent=d[0];document.querySelector("#district-title").textContent=d[1];document.querySelector("#district-description").textContent=d[2];document.querySelector("#district-count").textContent=String(i+1).padStart(2,"0")+" / 09";document.querySelector("#district-tags").innerHTML=d[3].map(t=>"<span>"+t+"</span>").join("");}
+nav.forEach(b=>b.addEventListener("click",()=>selectDistrict(Number(b.dataset.index))));
+const menu=document.querySelector(".menu");menu.addEventListener("click",()=>document.querySelector(".topbar nav").classList.toggle("open"));
+document.querySelectorAll(".topbar nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".topbar nav").classList.remove("open")));
+fetch("content/districts.json").then(r=>r.ok?r.json():Promise.reject()).then(data=>{if(Array.isArray(data)&&data.length===9){const names=data.map(x=>String(x.name||x.district||"").toUpperCase());nav.forEach((b,i)=>{if(names[i])b.querySelector("b").textContent=names[i]});}}).catch(()=>{});
